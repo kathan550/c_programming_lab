@@ -1,0 +1,29 @@
+MOBILE RECHARGE PLAN SELECTION
+================================
+
+Invented plans (checked from lowest to highest price):
+1. Starter: ₹199, validity 28 days, data 1.5 GB/day
+2. Plus:    ₹299, validity 28 days, data 2 GB/day
+3. Max:     ₹399, validity 56 days, data 3 GB/day
+
+Algorithm
+---------
+1. START.
+2. Display the three recharge plans and their prices, validity, and daily data.
+3. INPUT the user's required daily data in GB.
+4. INPUT the number of days for which the user needs the recharge.
+5. Set selected_plan to NONE.
+6. IF Starter data is at least the daily data need AND Starter validity is at least the days needed, ELSE continue to Step 8.
+7. Set selected_plan to Starter.
+8. IF selected_plan is NONE AND Plus data is at least the daily data need AND Plus validity is at least the days needed, ELSE continue to Step 10.
+9. Set selected_plan to Plus.
+10. IF selected_plan is NONE AND Max data is at least the daily data need AND Max validity is at least the days needed, ELSE continue to Step 12.
+11. Set selected_plan to Max.
+12. IF selected_plan is NONE, ELSE go to Step 14.
+13. OUTPUT "No plan fits your requirements."
+14. OUTPUT the selected plan name, price, validity, and daily data.
+15. END.
+
+Note: The plans are checked in increasing price order. Therefore, the first plan
+that fits is the cheapest plan that meets both requirements. In Step 12,
+the ELSE branch means a plan has already been selected; output that plan.

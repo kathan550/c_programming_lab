@@ -1,0 +1,28 @@
+TRACE OF FLOWCHART BOXES
+=========================
+
+Input 1: 1.5 GB per day for 28 days
+Visited boxes, in order:
+1. Start
+2. Input daily data need (GB) and days needed
+3. Set selected_plan = NONE
+4. Does Starter fit? 1.5 GB/day and 28 days
+5. Set selected_plan = Starter
+6. Output selected plan name, price, validity, and daily data
+7. End
+
+Result: Starter plan — ₹199, 28 days, 1.5 GB/day.
+The Starter plan is the cheapest plan and meets both requirements.
+
+Input 2: 10 GB per day for 28 days
+Visited boxes, in order:
+1. Start
+2. Input daily data need (GB) and days needed
+3. Set selected_plan = NONE
+4. Does Starter fit? 1.5 GB/day and 28 days
+5. Does Plus fit? 2 GB/day and 28 days
+6. Does Max fit? 3 GB/day and 56 days
+7. Output: No plan fits your requirements
+8. End
+
+Result: No plan fits. Even the Max plan provides only 3 GB/day.
