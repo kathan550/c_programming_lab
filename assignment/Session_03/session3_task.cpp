@@ -11,7 +11,7 @@ int main() {
     double discount_rate = 5.0;
 
     printf("Customer ID: %d\n", customer_id);
-    printf("Loyalty points: %.1f\n", loyalty_points);
+    printf("Loyalty points: %f\n", loyalty_points);
     printf("Member class: %c\n", member_class);
     printf("Discount rate: %f\n", discount_rate);
 
